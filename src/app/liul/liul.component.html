@@ -1,0 +1,17 @@
+<h2 class="text-center text-capitalize text-dark font-weight-bolder ">
+    Full stack road map list
+</h2>
+<ul class="list-group text-center text-info ">
+    <li class="list-group-item p-4" *ngFor="let skill of fullstack">
+        {{skill}}
+    </li>
+</ul>
+<hr>
+<h2 class="text-center text-capitalize text-dark font-weight-bolder ">
+    background color, color name
+</h2>
+<ul class="list-group text-center">
+    <li class="list-group-item p-4" *ngFor="let colo of color" [ngStyle]="{'background-color':colo}">
+        {{colo}}
+    </li>
+</ul>

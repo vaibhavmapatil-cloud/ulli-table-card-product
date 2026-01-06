@@ -1,0 +1,27 @@
+<h2 class="text-center text-capitalize text-dark font-weight-bolder ">
+    basic card
+</h2>
+<div class="container ">
+    <div class="row mt-5 ">
+
+        <div class="col-md-4 mb-4" *ngFor="let car of card">
+            <mat-card class="example-card bg-light ">
+                <mat-card-title class="text-center text-danger font-weight-bold">{{car.title}}</mat-card-title>
+                <strong>{{car.id}}</strong>
+                <mat-divider></mat-divider>
+                <mat-card-content class="info">
+
+                    <p>{{car.description}}</p>
+                </mat-card-content>
+
+                <mat-divider></mat-divider>
+                <mat-card-actions class="d-flex justify-content-between">
+                    <button mat-raised-button color="primary">edit</button>
+                    <button mat-raised-button color="warn">remove</button>
+                </mat-card-actions>
+            </mat-card>
+
+        </div>
+    </div>
+</div>
+<hr>
